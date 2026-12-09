@@ -1,0 +1,31 @@
+name: Node.js Application CI
+
+on: 
+   push:
+      branches:
+        - main
+        - staging
+   pull_request: 
+     branches:
+       - staging
+
+   workflow_dispatch:
+      
+jobs:
+  my-job:
+   runs-on: ubuntu-latest
+
+   steps: 
+      - name: Node start    
+        run: echo "Starting Node.js CI"
+      
+      - name: Node version
+        run: node --version
+         
+      - name: Npm version
+        run: npm --version
+
+      - name: Pipeline completed 
+        run : echo "CI checks completed"   
+         
+         
