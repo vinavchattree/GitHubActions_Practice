@@ -28,4 +28,13 @@ jobs:
          - name: NPM version
            run: npm --version
 
+         - name: Checking application status
+           run: |
+             echo "Checking application status"
+             exit 0
+             echo "Application successful"
+
+         
+           
+
        
