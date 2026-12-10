@@ -1,0 +1,31 @@
+name: Inventory Environment Check
+on: 
+ push: 
+  workflow_dispatch:
+
+jobs:   
+  enviornment-check:
+    runs-on: ubuntu-latest
+    env:
+      APP_NAME: Inventory-Service      
+
+      steps: 
+         - name: Check out repository code
+           uses: actions/checkout@v4
+
+         - name: Runner Information
+           run: |
+             pwd
+             whoami
+             git --version
+
+         - name: Application name
+           run: echo "$APP_NAME"
+
+         - name: Node js version
+           run: node --version
+
+         - name: NPM version
+           run: npm --version
+
+       
